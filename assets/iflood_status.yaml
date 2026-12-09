@@ -158,13 +158,19 @@ post:
     - {msg: max and timeseries spatial maps generated, time: '05:56:15'}
     start: '2026-12-09 05:42:59'
     status: completed
-  pipeline_completion: {end: null, log: null, start: null, status: waiting}
+  pipeline_completion:
+    end: '2026-12-09 06:45:43'
+    log:
+    - {msg: forecast cycle completed, time: '06:45:43'}
+    start: '2026-12-09 06:45:43'
+    status: completed
   push_to_s3:
-    end: '2026-12-09 06:43:31'
+    end: '2026-12-09 06:45:43'
     log:
     - {msg: data upload to S3 started, time: '06:36:32'}
     - {msg: flood alerts issues via MSG and Emails, time: '06:43:29'}
     - {msg: data upload to S3 completed, time: '06:43:31'}
+    - {msg: new forecast files are uploaded to S3, time: '06:45:43'}
     start: '2026-12-09 06:36:32'
     status: completed
 pre:
