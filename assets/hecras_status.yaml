@@ -1,9 +1,23 @@
 cycle_start: '2026-12-08 20:45:02'
 forecast:
   copy_forecast_results: {end: null, log: null, start: null, status: waiting}
-  run_forecast: {end: null, log: null, start: null, status: waiting}
+  run_forecast:
+    end: null
+    log:
+    - {msg: starting forecast, time: '20:49:10'}
+    start: '2026-12-08 20:49:10'
+    status: running
 nowcast:
-  run_nowcast: {end: null, log: null, start: null, status: waiting}
+  run_nowcast:
+    end: '2026-12-08 20:49:08'
+    log:
+    - {msg: copying previous restart file, time: '20:49:02'}
+    - {msg: Nowcast simulation started, time: '20:49:02'}
+    - {msg: model run finished, time: '20:49:06'}
+    - {msg: hotstart ready for next forecast, time: '20:49:07'}
+    - {msg: 100% completed, time: '20:49:08'}
+    start: '2026-12-08 20:49:02'
+    status: completed
 post:
   pipeline_completion: {end: null, log: null, start: null, status: waiting}
   process_forecast: {end: null, log: null, start: null, status: waiting}
@@ -24,8 +38,9 @@ pre:
     start: '2026-12-08 20:45:17'
     status: completed
   prep_simulation:
-    end: null
+    end: '2026-12-08 20:49:02'
     log:
     - {msg: Preparing Model files, time: '20:45:36'}
+    - {msg: Prepared Model files, time: '20:49:02'}
     start: '2026-12-08 20:45:36'
-    status: running
+    status: completed
