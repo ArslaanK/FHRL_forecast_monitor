@@ -62,12 +62,18 @@ nowcast:
 post:
   pipeline_completion: {end: null, log: null, start: null, status: waiting}
   process_forecast:
-    end: null
+    end: '2026-12-08 22:06:01'
     log:
     - {msg: running post processing workflow, time: '21:56:32'}
+    - {msg: post processing workflow completed, time: '22:06:01'}
     start: '2026-12-08 21:56:32'
+    status: completed
+  push_to_s3:
+    end: null
+    log:
+    - {msg: new forecast files are ready to be uploaded, time: '22:06:01'}
+    start: '2026-12-08 22:06:01'
     status: running
-  push_to_s3: {end: null, log: null, start: null, status: waiting}
 pre:
   get_flow_stage:
     end: '2026-12-08 20:45:17'
