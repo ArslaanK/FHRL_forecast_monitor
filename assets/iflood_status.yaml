@@ -10,6 +10,7 @@ nowcast:
     - {msg: Nowcast simulation started, time: '02:03:40'}
     - {msg: 0% completed - ERROR, time: '02:03:40'}
     - {msg: 5% completed - RUNNING, time: '02:06:01'}
+    - {msg: 12% completed - RUNNING, time: '02:08:02'}
     start: '2026-12-09 02:03:15'
     status: running
 post:
