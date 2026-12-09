@@ -1,10 +1,16 @@
 cycle_start: '2026-12-09 02:03:01'
 forecast:
   copy_forecast_results: {end: null, log: null, start: null, status: waiting}
-  run_forecast: {end: null, log: null, start: null, status: waiting}
+  run_forecast:
+    end: null
+    log:
+    - {msg: starting forecast, time: '02:29:48'}
+    - {msg: 0% completed - ERROR, time: '02:30:02'}
+    start: '2026-12-09 02:29:48'
+    status: running
 nowcast:
   run_nowcast:
-    end: null
+    end: '2026-12-09 02:29:46'
     log:
     - {msg: copying previous restart file, time: '02:03:15'}
     - {msg: Nowcast simulation started, time: '02:03:40'}
@@ -21,8 +27,11 @@ nowcast:
     - {msg: 81% completed - RUNNING, time: '02:24:01'}
     - {msg: 88% completed - RUNNING, time: '02:26:02'}
     - {msg: 100% completed - STABLE, time: '02:28:01'}
+    - {msg: model run finished, time: '02:29:01'}
+    - {msg: hotstart ready for next forecast, time: '02:29:46'}
+    - {msg: nowcast cycle completed, time: '02:29:46'}
     start: '2026-12-09 02:03:15'
-    status: running
+    status: completed
 post:
   create_timeseries: {end: null, log: null, start: null, status: waiting}
   fetch_competing_model: {end: null, log: null, start: null, status: waiting}
