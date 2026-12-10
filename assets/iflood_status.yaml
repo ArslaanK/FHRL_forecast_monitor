@@ -76,5 +76,5 @@ pre:
   prep_simulation: {end: null, log: null, start: null, status: waiting}
 system:
   cpu: 99.91
-  ram: 11.59
-  timestamp: "2026-12-10 08:00:03"
+  ram: 11.71
+  timestamp: "2026-12-10 08:10:02"
