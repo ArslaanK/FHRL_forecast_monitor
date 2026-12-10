@@ -32,4 +32,7 @@ post:
 pre:
   metforecast_processor: {end: null, log: null, start: null, status: waiting}
   prep_simulation: {end: null, log: null, start: null, status: waiting}
-system: {cpu: 98.29, ram: 22.42, timestamp: '2026-12-10 05:10:02'}
+system:
+  cpu: 2.37
+  ram: 1.25
+  timestamp: "2026-12-10 05:20:02"
