@@ -1,71 +1,14 @@
-cycle_start: '2026-12-09 20:45:01'
+cycle_start: '2026-12-10 02:03:08'
 forecast:
-  copy_forecast_results:
-    end: '2026-12-09 23:59:50'
-    log:
-    - {msg: copying results, time: '23:59:48'}
-    - {msg: copied results, time: '23:59:50'}
-    start: '2026-12-09 23:59:48'
-    status: completed
-  run_forecast:
-    end: '2026-12-09 23:59:48'
-    log:
-    - {msg: starting forecast, time: '20:49:57'}
-    - {msg: 0% completed, time: '20:50:01'}
-    - {msg: 100% completed, time: '23:59:48'}
-    start: '2026-12-09 20:49:57'
-    status: completed
+  copy_forecast_results: {end: null, log: null, start: null, status: waiting}
+  run_forecast: {end: null, log: null, start: null, status: waiting}
 nowcast:
-  run_nowcast:
-    end: '2026-12-09 20:49:53'
-    log:
-    - {msg: copying previous restart file, time: '20:49:48'}
-    - {msg: Nowcast simulation started, time: '20:49:48'}
-    - {msg: model run finished, time: '20:49:53'}
-    - {msg: hotstart ready for next forecast, time: '20:49:53'}
-    - {msg: 100% completed, time: '20:49:53'}
-    start: '2026-12-09 20:49:48'
-    status: completed
+  run_nowcast: {end: null, log: null, start: null, status: waiting}
 post:
-  pipeline_completion:
-    end: '2026-12-10 00:05:06'
-    log:
-    - {msg: forecast cycle completed, time: '00:05:06'}
-    start: '2026-12-10 00:05:06'
-    status: completed
-  process_forecast:
-    end: '2026-12-10 00:04:34'
-    log:
-    - {msg: running post processing workflow, time: '23:59:50'}
-    - {msg: post processing workflow completed, time: '00:04:34'}
-    start: '2026-12-09 23:59:50'
-    status: completed
-  push_to_s3:
-    end: '2026-12-10 00:05:05'
-    log:
-    - {msg: new forecast files are ready to be uploaded, time: '00:04:34'}
-    - {msg: new forecast files uploaded to s3, time: '00:05:05'}
-    start: '2026-12-10 00:04:34'
-    status: completed
+  pipeline_completion: {end: null, log: null, start: null, status: waiting}
+  process_forecast: {end: null, log: null, start: null, status: waiting}
+  push_to_s3: {end: null, log: null, start: null, status: waiting}
 pre:
-  get_flow_stage:
-    end: '2026-12-09 20:45:07'
-    log:
-    - {msg: downloading stage and flow observations, time: '20:45:07'}
-    start: '2026-12-09 20:45:07'
-    status: completed
-  metforecast_processor:
-    end: '2026-12-09 20:45:25'
-    log:
-    - {msg: downloading HRRR forecasts, time: '20:45:07'}
-    - {msg: downloading HRRR forecasts, time: '20:45:25'}
-    - {msg: processed HRRR forecasts, time: '20:45:25'}
-    start: '2026-12-09 20:45:07'
-    status: completed
-  prep_simulation:
-    end: '2026-12-09 20:49:47'
-    log:
-    - {msg: Preparing Model files, time: '20:45:25'}
-    - {msg: Prepared Model files, time: '20:49:47'}
-    start: '2026-12-09 20:45:25'
-    status: completed
+  get_flow_stage: {end: null, log: null, start: null, status: waiting}
+  metforecast_processor: {end: null, log: null, start: null, status: waiting}
+  prep_simulation: {end: null, log: null, start: null, status: waiting}
