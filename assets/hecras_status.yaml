@@ -27,7 +27,12 @@ nowcast:
     start: '2026-12-09 20:49:48'
     status: completed
 post:
-  pipeline_completion: {end: null, log: null, start: null, status: waiting}
+  pipeline_completion:
+    end: '2026-12-10 00:05:06'
+    log:
+    - {msg: forecast cycle completed, time: '00:05:06'}
+    start: '2026-12-10 00:05:06'
+    status: completed
   process_forecast:
     end: '2026-12-10 00:04:34'
     log:
@@ -36,11 +41,12 @@ post:
     start: '2026-12-09 23:59:50'
     status: completed
   push_to_s3:
-    end: null
+    end: '2026-12-10 00:05:05'
     log:
     - {msg: new forecast files are ready to be uploaded, time: '00:04:34'}
+    - {msg: new forecast files uploaded to s3, time: '00:05:05'}
     start: '2026-12-10 00:04:34'
-    status: running
+    status: completed
 pre:
   get_flow_stage:
     end: '2026-12-09 20:45:07'
