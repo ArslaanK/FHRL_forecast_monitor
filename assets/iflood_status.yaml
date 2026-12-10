@@ -17,18 +17,26 @@ nowcast:
   run_nowcast: {end: null, log: null, start: null, status: waiting}
 post:
   create_timeseries:
-    end: null
+    end: '2026-12-10 06:08:59'
     log:
     - {msg: timeseries extraction started, time: '05:55:43'}
+    - {msg: vector json files extracted, time: '06:08:40'}
+    - {msg: wse and wave validation timeseries generated, time: '06:08:58'}
+    - {msg: timeseries completed, time: '06:08:59'}
     start: '2026-12-10 05:55:43'
-    status: running
+    status: completed
   fetch_competing_model:
     end: '2026-12-10 05:57:29'
     log:
     - {msg: pulling timeseries forecast for other models, time: '05:57:29'}
     start: '2026-12-10 05:57:29'
     status: completed
-  gen_flood_alerts: {end: null, log: null, start: null, status: waiting}
+  gen_flood_alerts:
+    end: '2026-12-10 06:08:51'
+    log:
+    - {msg: Flood alerts generated, time: '06:08:51'}
+    start: '2026-12-10 06:08:51'
+    status: completed
   gen_nws_forecast:
     end: '2026-12-10 05:16:51'
     log:
@@ -53,7 +61,4 @@ post:
 pre:
   metforecast_processor: {end: null, log: null, start: null, status: waiting}
   prep_simulation: {end: null, log: null, start: null, status: waiting}
-system:
-  cpu: 7.71
-  ram: 2.15
-  timestamp: "2026-12-10 06:00:02"
+system: {cpu: 7.71, ram: 2.15, timestamp: '2026-12-10 06:00:02'}
