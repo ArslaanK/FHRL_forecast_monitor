@@ -185,4 +185,7 @@ pre:
     - {msg: Model files prepared for simulations, time: '15:03:08'}
     start: '2026-12-09 15:03:03'
     status: completed
-system: {cpu: 7.91, ram: 7.1, timestamp: '2026-12-09 19:40:02'}
+system:
+  cpu: 7.52
+  ram: 3.03
+  timestamp: "2026-12-09 19:50:02"
