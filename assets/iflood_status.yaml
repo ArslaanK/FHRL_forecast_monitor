@@ -75,6 +75,6 @@ pre:
   metforecast_processor: {end: null, log: null, start: null, status: waiting}
   prep_simulation: {end: null, log: null, start: null, status: waiting}
 system:
-  cpu: 96.67
-  ram: 20.36
-  timestamp: "2026-12-10 09:50:02"
+  cpu: 4.16
+  ram: 0.99
+  timestamp: "2026-12-10 10:00:02"
