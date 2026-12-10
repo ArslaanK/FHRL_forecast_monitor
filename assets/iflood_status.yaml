@@ -123,7 +123,12 @@ nowcast:
     start: '2026-12-09 15:03:08'
     status: completed
 post:
-  create_timeseries: {end: null, log: null, start: null, status: waiting}
+  create_timeseries:
+    end: null
+    log:
+    - {msg: timeseries extraction started, time: '19:08:52'}
+    start: '2026-12-09 19:08:52'
+    status: running
   fetch_competing_model: {end: null, log: null, start: null, status: waiting}
   gen_flood_alerts: {end: null, log: null, start: null, status: waiting}
   gen_nws_forecast:
@@ -134,12 +139,17 @@ post:
     start: '2026-12-09 18:27:28'
     status: completed
   gen_spatial_maps:
-    end: null
+    end: '2026-12-09 19:08:44'
     log:
     - {msg: max water spatial maps generated, time: '18:55:32'}
     - {msg: max pressure maps generated, time: '19:00:54'}
+    - {msg: max wind maps generated, time: '19:08:41'}
+    - {msg: max inundations maps generated, time: '19:08:42'}
+    - {msg: max wave height maps generated, time: '19:08:42'}
+    - {msg: max wave period maps generated, time: '19:08:43'}
+    - {msg: max and timeseries spatial maps generated, time: '19:08:44'}
     start: '2026-12-09 18:55:32'
-    status: running
+    status: completed
   pipeline_completion: {end: null, log: null, start: null, status: waiting}
   push_to_s3: {end: null, log: null, start: null, status: waiting}
 pre:
