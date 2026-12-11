@@ -16,6 +16,7 @@ forecast:
     - {msg: 9% completed - RUNNING, time: '15:46:01'}
     - {msg: 10% completed - RUNNING, time: '15:48:01'}
     - {msg: 11% completed - RUNNING, time: '15:50:01'}
+    - {msg: 12% completed - RUNNING, time: '15:52:01'}
     start: '2026-12-11 15:29:39'
     status: running
 nowcast:
@@ -65,7 +66,4 @@ pre:
     - {msg: Model files prepared for simulations, time: '15:03:07'}
     start: '2026-12-11 15:03:03'
     status: completed
-system:
-  cpu: 98.73
-  ram: 22.15
-  timestamp: "2026-12-11 15:50:02"
+system: {cpu: 98.73, ram: 22.15, timestamp: '2026-12-11 15:50:02'}
