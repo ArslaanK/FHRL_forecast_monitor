@@ -19,6 +19,7 @@ nowcast:
     - {msg: 63% completed - RUNNING, time: '15:20:02'}
     - {msg: 75% completed - RUNNING, time: '15:22:02'}
     - {msg: 83% completed - RUNNING, time: '15:24:02'}
+    - {msg: 89% completed - RUNNING, time: '15:26:01'}
     start: '2026-12-11 15:03:07'
     status: running
 post:
