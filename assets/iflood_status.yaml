@@ -134,6 +134,7 @@ post:
     end: null
     log:
     - {msg: max water spatial maps generated, time: '06:29:24'}
+    - {msg: max pressure maps generated, time: '06:34:46'}
     start: '2026-12-11 06:29:24'
     status: running
   pipeline_completion: {end: null, log: null, start: null, status: waiting}
@@ -153,7 +154,4 @@ pre:
     - {msg: Model files prepared for simulations, time: '02:03:07'}
     start: '2026-12-11 02:03:03'
     status: completed
-system:
-  cpu: 4.25
-  ram: 1.39
-  timestamp: "2026-12-11 06:30:02"
+system: {cpu: 4.25, ram: 1.39, timestamp: '2026-12-11 06:30:02'}
