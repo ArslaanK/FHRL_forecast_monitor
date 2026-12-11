@@ -9,6 +9,7 @@ nowcast:
     - {msg: copying previous restart file, time: '15:03:07'}
     - {msg: Nowcast simulation started, time: '15:03:21'}
     - {msg: 0% completed - ERROR, time: '15:03:21'}
+    - {msg: 6% completed - RUNNING, time: '15:06:01'}
     start: '2026-12-11 15:03:07'
     status: running
 post:
