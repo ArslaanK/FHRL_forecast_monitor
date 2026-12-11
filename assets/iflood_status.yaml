@@ -132,6 +132,7 @@ post:
     end: null
     log:
     - {msg: max water spatial maps generated, time: '18:42:41'}
+    - {msg: max pressure maps generated, time: '18:48:03'}
     start: '2026-12-11 18:42:41'
     status: running
   pipeline_completion: {end: null, log: null, start: null, status: waiting}
