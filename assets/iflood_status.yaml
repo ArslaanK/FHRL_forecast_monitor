@@ -5,6 +5,7 @@ forecast:
     end: null
     log:
     - {msg: starting forecast, time: '15:29:39'}
+    - {msg: 0% completed - ERROR, time: '15:30:01'}
     start: '2026-12-11 15:29:39'
     status: running
 nowcast:
@@ -54,4 +55,7 @@ pre:
     - {msg: Model files prepared for simulations, time: '15:03:07'}
     start: '2026-12-11 15:03:03'
     status: completed
-system: {cpu: 98.54, ram: 22.15, timestamp: '2026-12-11 15:20:03'}
+system:
+  cpu: 2.66
+  ram: 1.35
+  timestamp: "2026-12-11 15:30:02"
