@@ -128,7 +128,12 @@ post:
     - {msg: iFLOOD forecasts uploaded for NWS, time: '18:17:30'}
     start: '2026-12-11 18:14:47'
     status: completed
-  gen_spatial_maps: {end: null, log: null, start: null, status: waiting}
+  gen_spatial_maps:
+    end: null
+    log:
+    - {msg: max water spatial maps generated, time: '18:42:41'}
+    start: '2026-12-11 18:42:41'
+    status: running
   pipeline_completion: {end: null, log: null, start: null, status: waiting}
   push_to_s3: {end: null, log: null, start: null, status: waiting}
 pre:
@@ -146,7 +151,4 @@ pre:
     - {msg: Model files prepared for simulations, time: '15:03:07'}
     start: '2026-12-11 15:03:03'
     status: completed
-system:
-  cpu: 2.46
-  ram: 2.03
-  timestamp: "2026-12-11 18:40:02"
+system: {cpu: 2.46, ram: 2.03, timestamp: '2026-12-11 18:40:02'}
