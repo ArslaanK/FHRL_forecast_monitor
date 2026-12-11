@@ -11,6 +11,7 @@ nowcast:
     - {msg: 0% completed - ERROR, time: '15:03:21'}
     - {msg: 6% completed - RUNNING, time: '15:06:01'}
     - {msg: 13% completed - RUNNING, time: '15:08:01'}
+    - {msg: 25% completed - RUNNING, time: '15:10:02'}
     start: '2026-12-11 15:03:07'
     status: running
 post:
