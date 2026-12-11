@@ -17,6 +17,7 @@ nowcast:
     - {msg: 45% completed - RUNNING, time: '02:16:01'}
     - {msg: 50% completed - RUNNING, time: '02:18:01'}
     - {msg: 61% completed - RUNNING, time: '02:20:01'}
+    - {msg: 66% completed - RUNNING, time: '02:22:02'}
     start: '2026-12-11 02:03:08'
     status: running
 post:
@@ -42,7 +43,4 @@ pre:
     - {msg: Model files prepared for simulations, time: '02:03:07'}
     start: '2026-12-11 02:03:03'
     status: completed
-system:
-  cpu: 98.65
-  ram: 22.15
-  timestamp: "2026-12-11 02:20:02"
+system: {cpu: 98.65, ram: 22.15, timestamp: '2026-12-11 02:20:02'}
