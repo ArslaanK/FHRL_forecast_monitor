@@ -1,80 +1,37 @@
-cycle_start: null
+cycle_start: '2026-12-12 15:03:01'
 forecast:
-  copy_forecast_results:
-    end: '2026-12-12 05:32:56'
-    log:
-    - {msg: copying results, time: '05:32:52'}
-    - {msg: copied results, time: '05:32:56'}
-    start: '2026-12-12 05:32:52'
-    status: completed
-  run_forecast:
-    end: '2026-12-12 05:32:52'
-    log:
-    - {msg: model run finished, time: '05:32:52'}
-    start: '2026-12-12 05:32:52'
-    status: completed
+  copy_forecast_results: {end: null, log: null, start: null, status: waiting}
+  run_forecast: {end: null, log: null, start: null, status: waiting}
 nowcast:
-  run_nowcast: {end: null, log: null, start: null, status: waiting}
+  run_nowcast:
+    end: null
+    log:
+    - {msg: copying previous restart file, time: '15:03:08'}
+    - {msg: Nowcast simulation started, time: '15:03:26'}
+    - {msg: 0% completed - ERROR, time: '15:03:26'}
+    start: '2026-12-12 15:03:08'
+    status: running
 post:
-  create_timeseries:
-    end: '2026-12-12 06:27:36'
-    log:
-    - {msg: timeseries extraction started, time: '06:14:22'}
-    - {msg: vector json files extracted, time: '06:27:18'}
-    - {msg: wse and wave validation timeseries generated, time: '06:27:35'}
-    - {msg: timeseries completed, time: '06:27:36'}
-    start: '2026-12-12 06:14:22'
-    status: completed
-  fetch_competing_model:
-    end: '2026-12-12 06:16:06'
-    log:
-    - {msg: pulling timeseries forecast for other models, time: '06:16:06'}
-    start: '2026-12-12 06:16:06'
-    status: completed
-  gen_flood_alerts:
-    end: '2026-12-12 06:27:29'
-    log:
-    - {msg: Flood alerts generated, time: '06:27:29'}
-    start: '2026-12-12 06:27:29'
-    status: completed
-  gen_nws_forecast:
-    end: '2026-12-12 05:35:44'
-    log:
-    - {msg: started NWS forecast processing, time: '05:32:56'}
-    - {msg: iFLOOD forecasts uploaded for NWS, time: '05:35:44'}
-    start: '2026-12-12 05:32:56'
-    status: completed
-  gen_spatial_maps:
-    end: '2026-12-12 06:14:08'
-    log:
-    - {msg: max water spatial maps generated, time: '06:00:52'}
-    - {msg: max pressure maps generated, time: '06:06:15'}
-    - {msg: max wind maps generated, time: '06:14:06'}
-    - {msg: max inundations maps generated, time: '06:14:06'}
-    - {msg: max wave height maps generated, time: '06:14:06'}
-    - {msg: max wave period maps generated, time: '06:14:07'}
-    - {msg: max and timeseries spatial maps generated, time: '06:14:08'}
-    start: '2026-12-12 06:00:52'
-    status: completed
-  pipeline_completion:
-    end: '2026-12-12 06:56:56'
-    log:
-    - {msg: forecast cycle completed, time: '06:56:56'}
-    start: '2026-12-12 06:56:56'
-    status: completed
-  push_to_s3:
-    end: '2026-12-12 06:56:56'
-    log:
-    - {msg: data upload to S3 started, time: '06:53:55'}
-    - {msg: flood alerts issues via MSG and Emails, time: '06:54:41'}
-    - {msg: data upload to S3 completed, time: '06:54:44'}
-    - {msg: new forecast files are uploaded to S3, time: '06:56:56'}
-    start: '2026-12-12 06:53:55'
-    status: completed
+  create_timeseries: {end: null, log: null, start: null, status: waiting}
+  fetch_competing_model: {end: null, log: null, start: null, status: waiting}
+  gen_flood_alerts: {end: null, log: null, start: null, status: waiting}
+  gen_nws_forecast: {end: null, log: null, start: null, status: waiting}
+  gen_spatial_maps: {end: null, log: null, start: null, status: waiting}
+  pipeline_completion: {end: null, log: null, start: null, status: waiting}
+  push_to_s3: {end: null, log: null, start: null, status: waiting}
 pre:
-  metforecast_processor: {end: null, log: null, start: null, status: waiting}
-  prep_simulation: {end: null, log: null, start: null, status: waiting}
-system:
-  cpu: 0.66
-  ram: 0.91
-  timestamp: "2026-12-12 15:00:02"
+  metforecast_processor:
+    end: '2026-12-12 15:03:03'
+    log:
+    - {msg: downloading met, time: '15:03:02'}
+    - {msg: met processing failed, time: '15:03:03'}
+    start: '2026-12-12 15:03:02'
+    status: failed
+  prep_simulation:
+    end: '2026-12-12 15:03:08'
+    log:
+    - {msg: Preparing Model files, time: '15:03:03'}
+    - {msg: Model files prepared for simulations, time: '15:03:08'}
+    start: '2026-12-12 15:03:03'
+    status: completed
+system: {cpu: 0.0, ram: 0.0, timestamp: null}
