@@ -118,19 +118,26 @@ nowcast:
     status: completed
 post:
   create_timeseries:
-    end: null
+    end: '2026-12-13 06:08:12'
     log:
     - {msg: timeseries extraction started, time: '05:55:08'}
     - {msg: vector json files extracted, time: '06:07:53'}
+    - {msg: wse and wave validation timeseries generated, time: '06:08:11'}
+    - {msg: timeseries completed, time: '06:08:12'}
     start: '2026-12-13 05:55:08'
-    status: running
+    status: completed
   fetch_competing_model:
     end: '2026-12-13 05:56:51'
     log:
     - {msg: pulling timeseries forecast for other models, time: '05:56:51'}
     start: '2026-12-13 05:56:51'
     status: completed
-  gen_flood_alerts: {end: null, log: null, start: null, status: waiting}
+  gen_flood_alerts:
+    end: '2026-12-13 06:08:04'
+    log:
+    - {msg: Flood alerts generated, time: '06:08:04'}
+    start: '2026-12-13 06:08:04'
+    status: completed
   gen_nws_forecast:
     end: '2026-12-13 05:17:08'
     log:
