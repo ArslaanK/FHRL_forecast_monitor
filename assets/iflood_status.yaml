@@ -188,6 +188,6 @@ pre:
     start: '2026-12-12 15:03:03'
     status: completed
 system:
-  cpu: 96.52
-  ram: 20.47
-  timestamp: "2026-12-12 22:50:02"
+  cpu: 0.80
+  ram: 5.87
+  timestamp: "2026-12-12 23:00:02"
