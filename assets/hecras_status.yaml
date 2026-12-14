@@ -1,8 +1,14 @@
 cycle_start: '2026-12-14 08:45:01'
 forecast:
-  copy_forecast_results: {end: null, log: null, start: null, status: waiting}
+  copy_forecast_results:
+    end: '2026-12-14 10:06:41'
+    log:
+    - {msg: copying results, time: '10:06:39'}
+    - {msg: copied results, time: '10:06:41'}
+    start: '2026-12-14 10:06:39'
+    status: completed
   run_forecast:
-    end: null
+    end: '2026-12-14 10:06:39'
     log:
     - {msg: starting forecast, time: '08:48:49'}
     - {msg: 0% completed, time: '08:50:01'}
@@ -44,8 +50,9 @@ forecast:
     - {msg: 94% completed, time: '10:02:02'}
     - {msg: 96% completed, time: '10:04:02'}
     - {msg: 99% completed, time: '10:06:01'}
+    - {msg: 100% completed, time: '10:06:39'}
     start: '2026-12-14 08:48:49'
-    status: running
+    status: completed
 nowcast:
   run_nowcast:
     end: '2026-12-14 08:48:47'
@@ -59,7 +66,12 @@ nowcast:
     status: completed
 post:
   pipeline_completion: {end: null, log: null, start: null, status: waiting}
-  process_forecast: {end: null, log: null, start: null, status: waiting}
+  process_forecast:
+    end: null
+    log:
+    - {msg: running post processing workflow, time: '10:06:41'}
+    start: '2026-12-14 10:06:41'
+    status: running
   push_to_s3: {end: null, log: null, start: null, status: waiting}
 pre:
   get_flow_stage:
