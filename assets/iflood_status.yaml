@@ -6,6 +6,7 @@ forecast:
     log:
     - {msg: starting forecast, time: '02:32:11'}
     - {msg: 0% completed - RUNNING, time: '02:34:01'}
+    - {msg: 1% completed - RUNNING, time: '02:36:01'}
     start: '2026-12-14 02:32:11'
     status: running
 nowcast:
