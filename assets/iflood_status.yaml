@@ -130,6 +130,7 @@ post:
     end: null
     log:
     - {msg: timeseries extraction started, time: '19:28:31'}
+    - {msg: vector json files extracted, time: '19:41:50'}
     start: '2026-12-13 19:28:31'
     status: running
   fetch_competing_model:
@@ -175,7 +176,4 @@ pre:
     - {msg: Model files prepared for simulations, time: '15:03:08'}
     start: '2026-12-13 15:03:03'
     status: completed
-system:
-  cpu: 7.89
-  ram: 2.65
-  timestamp: "2026-12-13 19:40:02"
+system: {cpu: 7.89, ram: 2.65, timestamp: '2026-12-13 19:40:02'}
