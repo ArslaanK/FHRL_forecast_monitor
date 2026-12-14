@@ -162,11 +162,13 @@ post:
     status: completed
   pipeline_completion: {end: null, log: null, start: null, status: waiting}
   push_to_s3:
-    end: null
+    end: '2026-12-14 06:41:12'
     log:
     - {msg: data upload to S3 started, time: '06:40:24'}
+    - {msg: flood alerts issues via MSG and Emails, time: '06:41:09'}
+    - {msg: data upload to S3 completed, time: '06:41:12'}
     start: '2026-12-14 06:40:24'
-    status: running
+    status: completed
 pre:
   metforecast_processor:
     end: '2026-12-14 02:03:03'
