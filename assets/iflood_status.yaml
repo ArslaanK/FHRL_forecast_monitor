@@ -26,6 +26,7 @@ forecast:
     - {msg: 21% completed - RUNNING, time: '03:08:01'}
     - {msg: 22% completed - RUNNING, time: '03:10:01'}
     - {msg: 23% completed - RUNNING, time: '03:12:01'}
+    - {msg: 25% completed - RUNNING, time: '03:14:01'}
     start: '2026-12-15 02:31:42'
     status: running
 nowcast:
