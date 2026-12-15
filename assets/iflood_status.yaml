@@ -126,7 +126,12 @@ post:
     - {msg: timeseries extraction started, time: '05:55:29'}
     start: '2026-12-15 05:55:29'
     status: running
-  fetch_competing_model: {end: null, log: null, start: null, status: waiting}
+  fetch_competing_model:
+    end: '2026-12-15 05:57:20'
+    log:
+    - {msg: pulling timeseries forecast for other models, time: '05:57:20'}
+    start: '2026-12-15 05:57:20'
+    status: completed
   gen_flood_alerts: {end: null, log: null, start: null, status: waiting}
   gen_nws_forecast:
     end: '2026-12-15 05:19:14'
