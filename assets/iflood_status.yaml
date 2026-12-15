@@ -162,7 +162,12 @@ post:
     start: '2026-12-14 18:53:15'
     status: completed
   pipeline_completion: {end: null, log: null, start: null, status: waiting}
-  push_to_s3: {end: null, log: null, start: null, status: waiting}
+  push_to_s3:
+    end: null
+    log:
+    - {msg: data upload to S3 started, time: '19:46:01'}
+    start: '2026-12-14 19:46:01'
+    status: running
 pre:
   metforecast_processor:
     end: '2026-12-14 15:03:03'
@@ -178,7 +183,4 @@ pre:
     - {msg: Model files prepared for simulations, time: '15:03:07'}
     start: '2026-12-14 15:03:03'
     status: completed
-system:
-  cpu: 6.25
-  ram: 6.60
-  timestamp: "2026-12-14 19:40:02"
+system: {cpu: 6.25, ram: 6.6, timestamp: '2026-12-14 19:40:02'}
