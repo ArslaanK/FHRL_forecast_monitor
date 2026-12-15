@@ -75,6 +75,7 @@ forecast:
     - {msg: 85% completed - RUNNING, time: '04:52:01'}
     - {msg: 86% completed - RUNNING, time: '04:54:01'}
     - {msg: 87% completed - RUNNING, time: '04:56:02'}
+    - {msg: 89% completed - RUNNING, time: '04:58:01'}
     start: '2026-12-15 02:31:42'
     status: running
 nowcast:
